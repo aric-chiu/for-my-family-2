@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="x-status" content="測試版">
+<meta name="x-direction" content="觀望">
+<title>PLTR Palantir 分析報告</title>
+<style>
+body{font-family:-apple-system,"Microsoft JhengHei","Segoe UI",sans-serif;max-width:960px;margin:0 auto;padding:20px 16px 40px;background:#f8f9fa;color:#333;line-height:1.75;overflow-x:hidden}
+h1{color:#1a73e8;border-bottom:2px solid #1a73e8;padding-bottom:8px;font-size:26px}
+h2{color:#444;margin-top:36px;border-left:4px solid #1a73e8;padding-left:12px;font-size:21px}
+h3{color:#444;margin-top:26px;font-size:18px}
+a{color:#1a73e8}
+.nav a{text-decoration:none}
+.tag{display:inline-block;background:#fff3cd;color:#6b4e00;border:1px solid #e6c75a;border-radius:4px;font-size:14px;padding:0 8px;margin-left:8px;vertical-align:middle;font-weight:bold}
+.notice{background:#fff3cd;color:#5c4300;border:1px solid #e6c75a;border-radius:8px;padding:10px 16px}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff}
+th,td{border:1px solid #ddd;padding:8px 12px;text-align:left;font-size:14px}
+th{background:#1a73e8;color:#fff}
+tbody tr:nth-child(even){background:#f4f6f8}
+ul,ol{padding-left:24px}
+li{margin:4px 0}
+strong{color:#111}
+blockquote{margin:12px 0;padding:4px 16px;border-left:4px solid #ccc;color:#555}
+code{background:#f0f3f6;padding:2px 6px;border-radius:3px}
+.footer{margin-top:40px;padding-top:16px;border-top:1px solid #ddd;color:#666;font-size:13px}
+</style>
+</head>
+<body>
+<div class="nav"><a href="index.html">← 回首頁</a></div>
+<h1>PLTR Palantir 分析報告<span class="tag">測試版</span></h1>
+<p class="notice"><strong>這是測試版。</strong>分析規則還在確認，結論可能有誤，歡迎指正，請特別看最後的「需複查清單」。本報告不是投資建議。</p>
+<ul><li><strong>分析基準日</strong>：2026-12-22（美東收盤）</li><li><strong>筆記版本</strong>：最後修改於 2026-12-20</li><li><strong>下一交易日</strong>：2026-12-23（星期三）</li><li><strong>目前股價</strong>：205.75 美元（美股）</li><li>價格為<strong>還原股利與分割</strong>後的數字，和看盤軟體的歷史價格可能略有差異。</li><li>12/22 的日 K 收盤在 Yahoo 是空白的，收盤價取自 Yahoo 報價（報價時間 12/22 16:00 美東，正是收盤時間）。</li><li>所有判斷以<strong>收盤價</strong>為準。級數（細波／次級波）依「箱中有箱」判定，該規則<strong>暫訂</strong>。</li></ul>
+<h2>1. 操作建議</h2>
+<ul><li><strong>方向：觀望</strong>（不追高；已持有者續抱）<ul><li>11 月低點 143.49 之後，下跌已阻斷，依較強標準的試單（12/1）與加碼（12/8）訊號都已出現。</li><li>12/22 收 205.75，小幅回檔 0.6%；離 10/9 的前高 209.05 約 1.6%，離停損線 175.89 約 15%。</li><li>若已持有：目前沒有賣出訊號，依筆記續抱。</li></ul></li><li><strong>建議進場價位區間</strong>：等回檔收盤守住 <strong>188.41</strong> 之上、再反折向上；區間為 <strong>188.41～207.04</strong>。12/22 開始小幅回檔（205.75），<strong>下一個收盤若反折向上、且仍在 188.41 之上，條件就成立</strong>。</li><li><strong>停損點</strong>：收破上漲次箱底 <strong>175.89</strong>。之後若回檔再創新高，停損上移到那次回檔的低點。</li><li><strong>目標價</strong>：依規則取上方最近的次箱邊界，是 <strong>207.04</strong>（27 號箱頂，12/21 的收盤），再往上是 <strong>207.18</strong>（1 號箱頂，2025/11 的高點）、<strong>209.05</strong>（10/9 的前高）。之上沒有箱子，<strong>筆記未涵蓋</strong>。</li></ul>
+<p>（不含倉位建議）</p>
+<h3>接下來看什麼（日線收盤）</h3>
+<div class="table"><table><thead><tr><th>收盤情況</th><th>代表什麼</th></tr></thead><tbody><tr><td>回檔守住 188.41，再反折向上</td><td>過頂不破頂（第 9 招）→ 進場時機</td></tr><tr><td>收過 209.05</td><td>創新高，上方沒有箱子</td></tr><tr><td>回檔後反彈，沒收過前一個高點就反折</td><td>止漲缺口（第 4 招）→ 賣出</td></tr><tr><td>收破 175.89</td><td>細波上漲阻斷 → 停損</td></tr></tbody></table></div>
+<h2>2. 分析依據</h2>
+<h3>日線（主）</h3>
+<p><strong>近半年的次箱</strong></p>
+<!-- 次箱圖元件：由 _md2html.py 嵌入報告。只負責繪圖，箱子資料來自 stocks/{代號}/{代號}_boxes_{日期}.json -->
+<style>
+.bx,.bx *{box-sizing:border-box}
+.bx{--ink:#191919;--ink2:#666;--grid:#e7e7e7;--up:#ec4647;--down:#257de0;--surface:#fff;width:min(1272px,100vw - 32px);margin:12px 0 20px 50%;transform:translateX(-50%);background:var(--surface);border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,.1);padding:14px 16px;position:relative;color:var(--ink);font-size:14px}
+.bx-row{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-bottom:8px}
+.bx-row label,.bx-row span{display:inline-flex;align-items:center;gap:6px}
+.bx-key{color:var(--ink2);font-size:13px}
+.bx select{font:inherit;padding:3px 8px;border:1px solid #ccc;border-radius:6px;background:var(--surface);color:var(--ink)}
+.bx i{width:22px;height:13px;display:inline-block;border-radius:2px;flex:none}
+.bx-scroll{overflow-x:auto}
+.bx svg{display:block;width:100%;min-width:980px;height:auto;font-family:inherit}
+.bx-tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--grid);border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.16);padding:8px 10px;font-size:13px;line-height:1.5;display:none;max-width:270px;z-index:2}
+.bx-tip b{font-size:15px}
+.bx-tip .k{padding-left:6px;border-left:3px solid}
+.bx-hint{display:none;color:var(--ink2);font-size:13px;margin:0 0 6px}
+@media (max-width:1010px){.bx-hint{display:block}}
+.bx details{margin-top:10px}
+.bx summary{cursor:pointer;color:#1a73e8;font-weight:bold}
+.bx table{min-width:860px;font-variant-numeric:tabular-nums}
+.bx td,.bx th{white-space:nowrap}
+.bx td .sw{width:10px;height:10px;margin-right:6px}
+</style>
+<div class="bx" id="bx">
+  <div class="bx-row">
+    <label>顯示箱子 <select id="bx-min"><option value="0">全部</option><option value="1">高度 1% 以上</option><option value="3">高度 3% 以上</option></select></label>
+    <label><input type="checkbox" id="bx-up" checked> 回檔箱</label>
+    <label><input type="checkbox" id="bx-down" checked> 反彈箱</label>
+  </div>
+  <div class="bx-row bx-key">
+    <span><i style="border:2.5px solid var(--up)"></i>回檔箱（上漲中的修正）</span>
+    <span><i style="border:2.5px solid var(--down)"></i>反彈箱（下跌中的修正）</span>
+    <span><i style="border:3px solid var(--ink2)"></i>粗框：次級波（暫訂）</span>
+    <span><i style="border:1px solid var(--ink2)"></i>細框：細波</span>
+    <span><i style="border:2px dashed var(--ink2)"></i>虛線框：尚未定案</span>
+  </div>
+  <p class="bx-hint">← 左右滑動可看完整走勢，點一下顯示當天收盤</p>
+  <div class="bx-scroll"><svg id="bx-svg" viewBox="0 0 1240 780" role="img" aria-label="日線收盤價與所有次箱，完整數值見下方箱子明細"></svg></div>
+  <div class="bx-tip" id="bx-tip"></div>
+  <details><summary>箱子明細（所有編號的箱頂、箱底與日期）</summary><div class="bx-scroll"><table><thead><tr><th>編號</th><th>種類</th><th>箱頂</th><th>箱底</th><th>高度</th><th>b 點</th><th>c 點</th><th>越過 b 點</th><th>級數（暫訂）</th><th>目前角色</th></tr></thead><tbody id="bx-rows"></tbody></table></div></details>
+</div>
+<script id="bx-data" type="application/json">{"px": [["2026-06-01", 160.65], ["2026-06-02", 152.17], ["2026-06-03", 142.2], ["2026-06-04", 141.7], ["2026-06-05", 135.53], ["2026-06-08", 136.47], ["2026-06-09", 132.07], ["2026-06-10", 130.21], ["2026-06-11", 131.08], ["2026-06-12", 127.99], ["2026-06-15", 134.71], ["2026-06-16", 133.25], ["2026-06-17", 130.63], ["2026-06-18", 128.47], ["2026-06-22", 119.5], ["2026-06-23", 116.7], ["2026-06-24", 113.5], ["2026-06-25", 107.27], ["2026-06-26", 112.93], ["2026-06-29", 115.7], ["2026-06-30", 116.67], ["2026-07-01", 125.73], ["2026-07-02", 129.3], ["2026-07-06", 132.54], ["2026-07-07", 134.37], ["2026-07-08", 132.22], ["2026-07-09", 129.04], ["2026-07-10", 126.79], ["2026-07-13", 130.04], ["2026-07-14", 133.72], ["2026-07-15", 133.76], ["2026-07-16", 134.44], ["2026-07-17", 132.38], ["2026-07-20", 134.85], ["2026-07-21", 132.66], ["2026-07-22", 124.57], ["2026-07-23", 123.37], ["2026-07-24", 122.92], ["2026-07-27", 131.53], ["2026-07-28", 123.53], ["2026-07-29", 123.0], ["2026-07-30", 122.26], ["2026-07-31", 123.06], ["2026-08-03", 125.65], ["2026-08-04", 162.66], ["2026-08-05", 158.43], ["2026-08-06", 155.92], ["2026-08-07", 172.01], ["2026-08-10", 175.23], ["2026-08-11", 174.94], ["2026-08-12", 171.04], ["2026-08-13", 179.01], ["2026-08-14", 174.04], ["2026-08-17", 172.55], ["2026-08-18", 171.54], ["2026-08-19", 175.19], ["2026-08-20", 173.96], ["2026-08-21", 179.94], ["2026-08-24", 175.89], ["2026-08-25", 172.73], ["2026-08-26", 177.5], ["2026-08-27", 185.93], ["2026-08-28", 186.29], ["2026-08-31", 186.38], ["2026-09-01", 179.92], ["2026-09-02", 169.46], ["2026-09-03", 182.53], ["2026-09-04", 174.33], ["2026-09-08", 170.3], ["2026-09-09", 169.53], ["2026-09-10", 165.86], ["2026-09-11", 167.23], ["2026-09-14", 173.31], ["2026-09-15", 172.56], ["2026-09-16", 174.34], ["2026-09-17", 176.24], ["2026-09-18", 177.64], ["2026-09-21", 183.09], ["2026-09-22", 184.99], ["2026-09-23", 191.79], ["2026-09-24", 192.59], ["2026-09-25", 189.67], ["2026-09-28", 187.48], ["2026-09-29", 186.97], ["2026-09-30", 187.05], ["2026-10-01", 190.04], ["2026-10-02", 188.75], ["2026-10-05", 189.4], ["2026-10-06", 192.07], ["2026-10-07", 194.12], ["2026-10-08", 198.78], ["2026-10-09", 209.05], ["2026-10-12", 209.0], ["2026-10-13", 208.67], ["2026-10-14", 200.97], ["2026-10-15", 200.5], ["2026-10-16", 186.03], ["2026-10-19", 194.15], ["2026-10-20", 192.6], ["2026-10-21", 201.72], ["2026-10-22", 196.19], ["2026-10-23", 196.75], ["2026-10-26", 198.84], ["2026-10-27", 198.73], ["2026-10-28", 196.81], ["2026-10-29", 196.42], ["2026-10-30", 184.11], ["2026-11-02", 178.34], ["2026-11-03", 175.4], ["2026-11-04", 171.7], ["2026-11-05", 154.99], ["2026-11-06", 160.38], ["2026-11-09", 169.2], ["2026-11-10", 168.82], ["2026-11-11", 172.4], ["2026-11-12", 171.58], ["2026-11-13", 167.99], ["2026-11-16", 160.39], ["2026-11-17", 156.56], ["2026-11-18", 156.67], ["2026-11-19", 153.68], ["2026-11-20", 143.49], ["2026-11-23", 159.36], ["2026-11-24", 161.18], ["2026-11-25", 163.59], ["2026-11-27", 172.17], ["2026-11-30", 168.39], ["2026-12-01", 180.55], ["2026-12-02", 183.84], ["2026-12-03", 181.77], ["2026-12-04", 177.92], ["2026-12-07", 177.56], ["2026-12-08", 184.42], ["2026-12-09", 188.41], ["2026-12-10", 180.87], ["2026-12-11", 179.83], ["2026-12-14", 175.89], ["2026-12-15", 177.96], ["2026-12-16", 182.96], ["2026-12-17", 194.8], ["2026-12-18", 204.26], ["2026-12-21", 207.04], ["2026-12-22", 205.75]], "boxes": [{"n": 1, "kind": "up", "top": 207.18, "bot": 107.27, "b": "2025-11-03", "c": "2026-06-25", "done": "2026-10-09", "inner": 47, "role": ""}, {"n": 2, "kind": "down", "top": 134.71, "bot": 127.99, "b": "2026-06-12", "c": "2026-06-15", "done": "2026-06-22", "inner": 0, "role": ""}, {"n": 3, "kind": "up", "top": 134.37, "bot": 126.79, "b": "2026-07-07", "c": "2026-07-10", "done": "2026-07-16", "inner": 0, "role": ""}, {"n": 4, "kind": "up", "top": 134.44, "bot": 132.38, "b": "2026-07-16", "c": "2026-07-17", "done": "2026-07-20", "inner": 0, "role": ""}, {"n": 5, "kind": "up", "top": 134.85, "bot": 122.26, "b": "2026-07-20", "c": "2026-07-30", "done": "2026-08-04", "inner": 1, "role": ""}, {"n": 6, "kind": "down", "top": 131.53, "bot": 122.92, "b": "2026-07-24", "c": "2026-07-27", "done": "2026-07-30", "inner": 0, "role": ""}, {"n": 7, "kind": "up", "top": 162.66, "bot": 155.92, "b": "2026-08-04", "c": "2026-08-06", "done": "2026-08-07", "inner": 0, "role": ""}, {"n": 8, "kind": "up", "top": 175.23, "bot": 171.04, "b": "2026-08-10", "c": "2026-08-12", "done": "2026-08-13", "inner": 0, "role": ""}, {"n": 9, "kind": "up", "top": 179.01, "bot": 171.54, "b": "2026-08-13", "c": "2026-08-18", "done": "2026-08-21", "inner": 1, "role": ""}, {"n": 10, "kind": "up", "top": 175.19, "bot": 173.96, "b": "2026-08-19", "c": "2026-08-20", "done": "2026-08-21", "inner": 0, "role": ""}, {"n": 11, "kind": "up", "top": 179.94, "bot": 172.73, "b": "2026-08-21", "c": "2026-08-25", "done": "2026-08-27", "inner": 0, "role": ""}, {"n": 12, "kind": "up", "top": 186.38, "bot": 165.86, "b": "2026-08-31", "c": "2026-09-10", "done": "2026-09-23", "inner": 2, "role": ""}, {"n": 13, "kind": "down", "top": 182.53, "bot": 169.46, "b": "2026-09-02", "c": "2026-09-03", "done": "2026-09-10", "inner": 0, "role": ""}, {"n": 14, "kind": "up", "top": 173.31, "bot": 172.56, "b": "2026-09-14", "c": "2026-09-15", "done": "2026-09-16", "inner": 0, "role": ""}, {"n": 15, "kind": "up", "top": 192.59, "bot": 186.97, "b": "2026-09-24", "c": "2026-09-29", "done": "2026-10-07", "inner": 1, "role": "10 月高點前的上漲次箱（次級波），10/16 跌破"}, {"n": 16, "kind": "up", "top": 190.04, "bot": 188.75, "b": "2026-10-01", "c": "2026-10-02", "done": "2026-10-06", "inner": 0, "role": ""}, {"n": 17, "kind": "up", "top": 209.05, "bot": 143.49, "b": "2026-10-09", "c": "2026-11-20", "done": null, "inner": 10, "role": "形成中，143.49 尚未跌破"}, {"n": 18, "kind": "down", "top": 201.72, "bot": 186.03, "b": "2026-10-16", "c": "2026-10-21", "done": "2026-10-30", "inner": 2, "role": ""}, {"n": 19, "kind": "up", "top": 194.15, "bot": 192.6, "b": "2026-10-19", "c": "2026-10-20", "done": "2026-10-21", "inner": 0, "role": ""}, {"n": 20, "kind": "down", "top": 198.84, "bot": 196.19, "b": "2026-10-22", "c": "2026-10-26", "done": "2026-10-30", "inner": 0, "role": ""}, {"n": 21, "kind": "down", "top": 172.4, "bot": 154.99, "b": "2026-11-05", "c": "2026-11-11", "done": "2026-11-19", "inner": 2, "role": "下跌次箱（次級波），12/1 收過箱頂"}, {"n": 22, "kind": "up", "top": 169.2, "bot": 168.82, "b": "2026-11-09", "c": "2026-11-10", "done": "2026-11-11", "inner": 0, "role": ""}, {"n": 23, "kind": "down", "top": 156.67, "bot": 156.56, "b": "2026-11-17", "c": "2026-11-18", "done": "2026-11-19", "inner": 0, "role": "下跌次箱（細波），高度只有 0.07%"}, {"n": 24, "kind": "up", "top": 172.17, "bot": 168.39, "b": "2026-11-27", "c": "2026-11-30", "done": "2026-12-01", "inner": 0, "role": ""}, {"n": 25, "kind": "up", "top": 183.84, "bot": 177.56, "b": "2026-12-02", "c": "2026-12-07", "done": "2026-12-08", "inner": 0, "role": "回檔箱，12/8 收過箱頂"}, {"n": 26, "kind": "up", "top": 188.41, "bot": 175.89, "b": "2026-12-09", "c": "2026-12-14", "done": "2026-12-17", "inner": 0, "role": "目前的上漲次箱，箱底是停損線"}, {"n": 27, "kind": "up", "top": 207.04, "bot": 205.75, "b": "2026-12-21", "c": "2026-12-22", "done": null, "inner": 0, "role": "12/22 開始的回檔，形成中"}], "defaultMin": 0, "levels": [[17, "top", "前高"], [26, "top", "上漲次箱頂"], [26, "bot", "停損線"], [21, "top", "次級波下跌次箱頂"]], "marks": [["2026-10-09", false], ["2026-11-20", true], ["2026-12-22", false]]}</script>
+<script>
+(()=>{
+const {px,boxes,levels,marks,defaultMin=0}=JSON.parse(document.getElementById('bx-data').textContent);
+const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg',svg=$('bx-svg'),tip=$('bx-tip');
+const W=1240,H=780,L=58,R=158,T=26,B=40,last=px.length-1;
+const vals=px.map(p=>p[1]),span=Math.max(...vals)-Math.min(...vals),lo=Math.min(...vals)-span*.08,hi=Math.max(...vals)+span*.08;
+const raw=span/6,mag=10**Math.floor(Math.log10(raw)),step=[1,2,5,10].map(k=>k*mag).find(k=>k>=raw);
+const idx=Object.fromEntries(px.map((p,i)=>[p[0],i]));
+const X=i=>L+(W-L-R)*i/last,Y=v=>T+(H-T-B)*(hi-v)/(hi-lo);
+const el=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;svg.appendChild(e);return e};
+const dec=px.some(p=>Math.round(p[1]*100)%10!==0)?2:1; // 價格有到小數第二位（例如 36.05）時顯示兩位
+const f=v=>v.toFixed(dec),md=d=>d?`${d.slice(0,4)<px[last][0].slice(0,4)?d.slice(0,4)+'/':''}${+d.slice(5,7)}/${+d.slice(8)}`:'尚未';
+const color=b=>b.kind==='up'?'var(--up)':'var(--down)',kind=b=>b.kind==='up'?'回檔箱':'反彈箱',pct=b=>(b.top/b.bot-1)*100,end=b=>b.done?idx[b.done]:last,start=b=>idx[b.b]??0; // 起點早於圖表範圍時，從左緣畫起
+let cross,vis=[];
+function draw(){
+  svg.replaceChildren();
+  for(let v=Math.ceil(lo/step)*step;v<hi;v+=step){el('line',{x1:L,x2:W-R,y1:Y(v),y2:Y(v),stroke:'var(--grid)'});el('text',{x:L-8,y:Y(v)+5,'text-anchor':'end','font-size':13,fill:'var(--ink2)'},+v.toFixed(2))}
+  let m='';px.forEach((p,i)=>{const k=p[0].slice(0,7);if(k!==m){m=k;el('line',{x1:X(i),x2:X(i),y1:H-B,y2:H-B+6,stroke:'var(--ink2)'});el('text',{x:X(i)+4,y:H-B+21,'font-size':13,fill:'var(--ink2)'},`${+k.slice(5)}月`)}});
+  const min=+$('bx-min').value,on={up:$('bx-up').checked,down:$('bx-down').checked};
+  vis=boxes.filter(b=>pct(b)>=min&&on[b.kind]);
+  // 右側價位標籤：線畫在實際價位，標籤依序往下錯開，避免數值接近時重疊
+  const tags=[];
+  for(const [n,side,name] of levels){const b=vis.find(q=>q.n===n);if(!b)continue;const y=Y(b[side]);
+    el('line',{x1:X(end(b)),x2:W-R+4,y1:y,y2:y,stroke:color(b),'stroke-dasharray':'5 4',opacity:.75});
+    tags.push({y,v:b[side],name})}
+  tags.sort((p,q)=>p.y-q.y);let prev=-1e9;
+  for(const t of tags){const ly=Math.max(t.y,prev+30);prev=ly;
+    if(ly-t.y>2)el('line',{x1:W-R+4,x2:W-R+9,y1:t.y,y2:ly-5,stroke:'var(--ink2)'});
+    el('text',{x:W-R+10,y:ly-1,'font-size':13.5,'font-weight':700,fill:'var(--ink)'},f(t.v));el('text',{x:W-R+10,y:ly+13,'font-size':12,fill:'var(--ink2)'},t.name)}
+  const bySize=[...vis].sort((p,q)=>q.inner-p.inner||p.n-q.n);
+  for(const b of bySize){const x=X(start(b)),y=Y(b.top),r=el('rect',{x,y,width:X(end(b))-x,height:Y(b.bot)-y,fill:color(b),'fill-opacity':b.inner?.05:.12,stroke:color(b),'stroke-width':b.inner?2.5:1.25});if(!b.done)r.setAttribute('stroke-dasharray','8 5')}
+  el('path',{d:px.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(p[1]).toFixed(1)).join(''),fill:'none',stroke:'var(--ink)','stroke-width':2,'stroke-linejoin':'round'});
+  // 編號標籤：找離箱子最近、不壓到其他標籤與價格線的位置
+  const pts=[],placed=[];
+  for(const [d,below] of marks){const i=idx[d],v=vals[i],e=i===last,w=((e?3:0)+f(v).length)*8.5,x=e?X(i)-8-w:X(i)-w/2,y=Y(v)+(below?8:-25); // 現價與高低點文字的位置，編號要避開
+    placed.push([x,y,w])}
+  for(let i=1;i<=last;i++)for(let k=0;k<4;k++)pts.push([X(i-1)+(X(i)-X(i-1))*k/4,Y(vals[i-1])+(Y(vals[i])-Y(vals[i-1]))*k/4]);
+  for(const b of bySize){
+    const x0=X(start(b)),x1=X(end(b)),y0=Y(b.top),y1=Y(b.bot),w=b.n>9?21:15,h=16,mid=(x0+x1-w)/2,c=[];
+    for(const d of [0,14,28])c.push([x0,y0-h-3-d],[x1-w,y0-h-3-d],[mid,y0-h-3-d],[x0,y1+3+d],[x1-w,y1+3+d],[mid,y1+3+d],[x1+4+d,y0],[x0-w-4-d,y0],[x1+4+d,y1-h],[x0-w-4-d,y1-h]);
+    const score=([x,y])=>placed.filter(p=>x<p[0]+p[2]+2&&p[0]<x+w+2&&y<p[1]+h+2&&p[1]<y+h+2).length*50+pts.filter(p=>p[0]>x-3&&p[0]<x+w+3&&p[1]>y-3&&p[1]<y+h+3).length+(x<L||x+w>W-R||y<2?100:0);
+    let best=c[0],s=1e9;for(const q of c){const v=score(q);if(v<s){s=v;best=q}if(!v)break}
+    placed.push([best[0],best[1],w]);
+    el('rect',{x:best[0],y:best[1],width:w,height:h,rx:4,fill:'var(--surface)',stroke:color(b),'stroke-width':b.inner?2:1});
+    el('text',{x:best[0]+w/2,y:best[1]+12.5,'text-anchor':'middle','font-size':12,'font-weight':b.inner?700:400,fill:'var(--ink)'},b.n);
+  }
+  for(const [d,below] of marks){const i=idx[d],v=vals[i],e=i===last;
+    el('circle',{cx:X(i),cy:Y(v),r:4.5,fill:'var(--ink)',stroke:'var(--surface)','stroke-width':2});
+    el('text',{x:X(i)-(e?8:0),y:Y(v)+(below?22:-11),'text-anchor':e?'end':'middle','font-size':13.5,'font-weight':700,fill:'var(--ink)'},(e?'現價 ':'')+f(v))}
+  cross=el('line',{y1:T,y2:H-B,stroke:'var(--ink2)',visibility:'hidden'});
+  for(const tr of $('bx-rows').children)tr.hidden=!vis.some(b=>b.n==tr.dataset.n);
+}
+function move(e){
+  const q=svg.getBoundingClientRect(),i=Math.max(0,Math.min(last,Math.round(((e.clientX-q.left)*W/q.width-L)/(W-L-R)*last))),d=px[i][0];
+  for(const [k,v] of [['x1',X(i)],['x2',X(i)],['visibility','visible']])cross.setAttribute(k,v);
+  tip.replaceChildren();
+  const add=(t,tag='div')=>{const n=document.createElement(tag);n.textContent=t;tip.appendChild(n);return n};
+  add(f(px[i][1]),'b');add(`${d} 收盤`);
+  for(const b of vis)if(i>=start(b)&&i<=end(b)){const n=add(`${b.n} ${kind(b)} ${f(b.top)} / ${f(b.bot)}`);n.className='k';n.style.borderColor=color(b)}
+  tip.style.display='block';
+  const c=$('bx').getBoundingClientRect();let x=e.clientX-c.left+16;if(x+tip.offsetWidth>c.width-8)x=e.clientX-c.left-tip.offsetWidth-16;
+  tip.style.left=Math.max(4,x)+'px';tip.style.top=Math.max(4,Math.min(e.clientY-c.top+12,c.height-tip.offsetHeight-8))+'px';
+}
+svg.addEventListener('pointermove',move);svg.addEventListener('pointerdown',move);
+svg.addEventListener('pointerleave',()=>{tip.style.display='none';cross.setAttribute('visibility','hidden')});
+for(const b of boxes){const tr=document.createElement('tr');tr.dataset.n=b.n;
+  [b.n,kind(b),f(b.top),f(b.bot),pct(b).toFixed(1)+'%',md(b.b),md(b.c),md(b.done),b.inner?`次級波（內含 ${b.inner} 個）`:'細波',b.role||''].forEach((v,i)=>{const td=document.createElement('td');if(i===1){const s=document.createElement('i');s.className='sw';s.style.background=color(b);td.append(s)}td.append(String(v));tr.append(td)});$('bx-rows').append(tr)}
+for(const id of ['bx-min','bx-up','bx-down'])$(id).addEventListener('change',draw);
+$('bx-min').value=String(defaultMin);
+draw();
+svg.parentElement.scrollLeft=svg.parentElement.scrollWidth; // 窄螢幕先看最新走勢
+})();
+</script>
+
+<p>圖上預設顯示全部箱子；可以改選只看高度 1% 或 3% 以上的。1 號箱的起點早於圖表左緣（2025/11/3）。畫箱的規則：</p>
+<ul><li>以收盤價連線，出現 1 根反向收盤就可能成箱；b 點還沒被越過之前，c 點延伸到整段修正的極值收盤。</li><li>箱子裡面還有完整的小箱，算次級波；沒有就算細波。這條是由教材案例歸納的，<strong>還在確認中</strong>。</li></ul>
+<p><strong>判斷用到的 4 個箱子</strong></p>
+<div class="table"><table><thead><tr><th>編號</th><th>箱子</th><th>箱頂</th><th>箱底</th><th>級數（暫訂）</th><th>形成期間</th></tr></thead><tbody><tr><td>15</td><td>10 月高點前的上漲次箱</td><td>192.59</td><td>186.97</td><td>次級波（內含 1 個小箱）</td><td>9/24～10/7</td></tr><tr><td>21</td><td>下跌次箱（大）</td><td>172.40</td><td>154.99</td><td>次級波（內含 2 個小箱）</td><td>11/5～11/19</td></tr><tr><td>23</td><td>下跌次箱（小）</td><td>156.67</td><td>156.56</td><td>細波</td><td>11/17～11/19</td></tr><tr><td>26</td><td>目前的上漲次箱</td><td>188.41</td><td>175.89</td><td>細波</td><td>12/9～12/17</td></tr></tbody></table></div>
+<ol><li><strong>10 月高點後的下跌</strong>（第 4 招、阻斷）<ul><li>最高收盤是 10/9 的 209.05。10/16 收 186.03，收破上漲次箱底 186.97，上漲阻斷。</li><li>10/19 反彈到 194.15，10/20 收 192.60 反折，<strong>止漲缺口</strong>成立。之後跌到 11/20 的 143.49，跌幅約 31%。</li></ul></li><li><strong>下跌已阻斷</strong>（SOP 第 2、3 條）<ul><li>11/23 收 159.36 收過 156.67，細波的下跌阻斷；11/27 收 172.17 只差 0.23 美元沒收過 172.40，12/1 收 180.55 才收過，次級波的下跌也阻斷。</li></ul></li><li><strong>兩層都出現過頂不破頂</strong>（第 9 招）<ul><li>細波：11/30 回檔收 168.39，沒有跌回 156.67 以下；12/1 收 180.55 反折 → 依較強標準，<strong>試單時機在 12/1</strong>。</li><li>次級波：12/7 回檔收 177.56、12/14 收 175.89，都守在 172.40 之上；12/8 收 184.42、12/15 收 177.96 反折 → <strong>加碼時機在 12/8</strong>。</li></ul></li><li><strong>一路墊高，回到前高附近</strong>（第 5 招）<ul><li>12/17 收 194.80，收過上漲次箱頂 188.41，也收過 10 月下跌前的上漲次箱頂 192.59；12/18 收 204.26，12/21 收 207.04；12/22 收 205.75，第一次小幅回檔。</li><li>最近兩個回檔箱 183.84／177.56 和 188.41／175.89 有重疊，曾是動能轉弱的觀察訊號，之後才向上突破。</li></ul></li><li><strong>目前沒有賣出訊號，持有者續抱</strong>（第 4、6 招）<ul><li>12/17 起連三天收高，12/22 小幅回檔到 205.75；沒有止漲缺口，也沒有收破 175.89。</li></ul></li><li><strong>為什麼不建議現在追</strong>（第 4 招、SOP 第 4 條）<ul><li>現價離停損線 175.89 約 15%；訊號出現後還能不能追價，<strong>筆記未涵蓋</strong>。</li></ul></li></ol>
+<h3>週線（輔）</h3>
+<ul><li><strong>12/21 當週只有週一、週二 2 天，還沒收完</strong>。</li><li><strong>下跌已阻斷</strong>：最高收盤 209.05（10/5 當週），最低 143.49（11/16 當週）。下跌次箱是 167.99／160.38（11/2～11/9 當週），11/23 當週收 172.17 收過。</li><li><strong>之後每週收高</strong>：177.92 → 179.83 → 204.26，本週暫收 205.75。</li><li><strong>結論</strong>：和日線一致，多頭。</li></ul>
+<h3>月線（輔）</h3>
+<ul><li><strong>12 月還沒收完</strong>，12 月的 205.75 是暫時數字。</li><li><strong>前一段修正已結束</strong>：2025/10 收 200.47 是月線前高；2026/1 收 146.59 跌破上漲次箱底 156.71，上漲阻斷。下跌次箱是 156.54／137.19（2026/2～5），8 月收 186.38 收過，下跌阻斷。</li><li><strong>過頂不破頂</strong>：9～11 月收 187.05、184.11、168.39，都在 156.54 之上。</li><li>12 月若收在 200.47 之上，月線就創新高。</li><li><strong>結論</strong>：偏多，等 12 月收盤確認。</li></ul>
+<h2>3. 風險提示</h2>
+<ul><li><strong>接近前高</strong>：209.05 只比現價高約 1.6%，能不能突破還不確定。</li><li><strong>離停損線遠</strong>：175.89 比現價低約 15%。</li><li><strong>波動大</strong>：10/9 到 11/20 的 30 個交易日跌約 31%。</li></ul>
+<h2>4. 需複查清單</h2>
+<ol><li><strong>23 號箱（156.67／156.56）算不算一個箱子</strong>：它只差 0.11 美元（0.07%）。若不算數，細波的試單訊號就不存在，試單與加碼會合併成 12/8 一次。</li><li><strong>訊號出現後已大漲，能不能追</strong>：筆記只寫了「過而不破」是進場點，沒有說離進場點多遠就不該追。這裡採保守的觀望。</li><li><strong>前高附近要不要先賣</strong>：筆記沒有「前高是壓力」的說法，所以本報告沒有因為接近 209.05 而建議賣出；若你認為應該，需要補進筆記。</li></ol>
+<div class="footer">箱波均控盤戰法分析報告 · 由 Claude Code 產出 · 不構成投資建議</div>
+</body>
+</html>
